@@ -3,7 +3,7 @@
   flex-wrap: wrap;
   align-items: start;
   gap: 6px;
-  padding: 6px;
+  padding: calc(6px * var(--ui-padding-scale, 1));
 }
 .foss-earth-dev__section { width: fit-content; max-width: 100%; }
 .foss-earth-dev__section h3 { font-size: 1em; margin: 0 0 3px; }
